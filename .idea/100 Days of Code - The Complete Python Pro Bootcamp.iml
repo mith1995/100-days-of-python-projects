@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="PYTHON_MODULE" version="4">
+  <component name="NewModuleRootManager">
+    <content url="file://$MODULE_DIR$">
+      <excludeFolder url="file://$MODULE_DIR$/Day 16/turtle grapics project/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/Day 17/quiz-game-start/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/Day 18/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/Day 19/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/Day 20/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/Day 23/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/Day 24/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/Day 25/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/Day 26/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/Day 27/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/Day 22/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/Mail+Merge+Project+Start/Mail Merge Project Start/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/day-25-us-states-game-start/.venv" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+  <component name="TestRunnerService">
+    <option name="PROJECT_TEST_RUNNER" value="Unittests" />
+  </component>
+</module>
